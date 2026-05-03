@@ -3,293 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>የመዳን ቃል - Yemedan Kal</title>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <title>የመዳን ቃል - ኦፊሴላዊ ድረ-ገጽ</title>
     <style>
-        :root {
-            --primary-color: #2c3e50;
-            --accent-color: #d4af37; /* Gold color for spiritual feel */
-            --text-light: #ffffff;
-            --bg-light: #f9f9f9;
-        }
-
+        /* የዌብሳይቱ አጠቃላይ መልክ */
         body {
-            font-family: 'Noto Sans Ethiopic', 'Poppins', sans-serif;
+            font-family: 'Segoe UI', Arial, sans-serif;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-            background-color: var(--bg-light);
-            color: #333;
-            line-height: 1.6;
-        }
-
-        /* Navigation */
-        nav {
-            background-color: var(--primary-color);
-            padding: 1rem 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
-        }
-
-        nav .logo {
-            color: var(--accent-color);
-            font-size: 1.5rem;
-            font-weight: bold;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-        }
-
-        nav ul li { margin-left: 20px; }
-
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: 0.3s;
-        }
-
-        nav ul li a:hover { color: var(--accent-color); }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1504052434139-ad2b49e921da?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
-            background-size: cover;
-            background-position: center;
-            height: 80vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+            background-color: #f0f2f5;
+            color: #1c1e21;
             text-align: center;
-            color: white;
         }
 
-        .hero h1 { font-size: 4rem; margin-bottom: 10px; color: var(--accent-color); }
-        .hero p { font-size: 1.5rem; font-style: italic; }
+        /* የላይኛው ክፍል (Header) */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4ca1af);
+            color: white;
+            padding: 60px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
 
-        /* Stats Section */
-        .stats {
-            display: flex;
-            justify-content: space-around;
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* ዋናው ይዘት (Main Content) */
+        .main-container {
+            max-width: 800px;
+            margin: 40px auto;
             background: white;
-            padding: 40px 10%;
-            margin-top: -50px;
-            border-radius: 10px;
+            padding: 40px;
+            border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            width: 80%;
-            margin-left: auto;
-            margin-right: auto;
         }
 
-        .stat-item h3 { color: var(--primary-color); font-size: 2rem; margin: 0; }
-        .stat-item p { color: #777; margin: 5px 0 0; }
-
-        /* Sections */
-        section { padding: 80px 10%; }
-        h2 { text-align: center; color: var(--primary-color); margin-bottom: 40px; }
-
-        /* Prayer Form */
-        .prayer-form {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            max-width: 600px;
-            margin: 0 auto;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        h2 {
+            color: #2c3e50;
+            font-size: 2em;
         }
 
-        input, textarea, select {
-            width: 100%;
-            padding: 12px;
-            margin: 10px 0;
-            border: 1px solid #ddd;
-            border-radius: 5px;
+        .description {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #4b4f56;
+            margin-bottom: 30px;
         }
 
-        .btn {
-            background: var(--accent-color);
-            color: #000;
-            border: none;
-            padding: 12px 30px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-weight: bold;
-            display: block;
-            width: 100%;
-            text-decoration: none;
-            text-align: center;
-        }
-
-        .btn:hover { background: #b8962d; }
-
-        /* Bible Study */
-        .bible-study-list { list-style: none; padding: 0; }
-        .bible-item {
-            background: white;
-            margin: 10px 0;
-            padding: 15px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-left: 5px solid var(--accent-color);
-        }
-
-        /* Footer & Contact */
-        footer {
-            background: var(--primary-color);
+        /* የቴሌግራም በተን (Telegram Button) */
+        .telegram-btn {
+            display: inline-block;
+            background-color: #0088cc;
             color: white;
-            padding: 50px 10% 20px;
+            padding: 18px 35px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,136,204,0.3);
         }
 
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
+        .telegram-btn:hover {
+            background-color: #0077b5;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,136,204,0.4);
         }
 
-        .footer-bottom {
-            text-align: center;
-            margin-top: 40px;
-            border-top: 1px solid #444;
-            padding-top: 20px;
-        }
-
-        @media (max-width: 768px) {
-            nav ul { display: none; }
-            .hero h1 { font-size: 2.5rem; }
-            .stats { flex-direction: column; text-align: center; gap: 20px; }
+        /* የበታችኛው ክፍል (Footer) */
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #777;
         }
     </style>
 </head>
 <body>
 
-    <nav>
-        <div class="logo">የመዳን ቃል</div>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#study">Bible Study</a></li>
-            <li><a href="#resources">Resources</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <div id="home" class="hero">
+    <header>
         <h1>የመዳን ቃል</h1>
-        <p>"ለሕይወት መንገድ"</p>
-        <a href="https://t.me/yemedan_kal" class="btn" style="width: auto; margin-top: 20px;">Join Telegram Channel</a>
+        <p>"ቃሉን ሰምቶ ከመዳን በላይ ምን የታደለ ሕይወት አለ!"</p>
+    </header>
+
+    <div class="main-container">
+        <h2>እንኳን በደህና መጡ!</h2>
+        <p class="description">
+            የመዳን ቃል የቴሌግራም ቻናል መንፈሳዊ ትምህርቶች፣ ወቅታዊ ጥቅሶች እና የሕይወት መመሪያዎች የሚጋሩበት መድረክ ነው። 
+            ነፍስዎን የሚመግብና ሕይወትዎን የሚያለመልም የእግዚአብሔር ቃል በየቀኑ እንዲደርስዎ ቤተሰብ ይሁኑ።
+        </p>
+        
+        <a href="https://t.me/Yemedanikal" target="_blank" class="telegram-btn">
+            በቴሌግራም ይቀላቀሉን
+        </a>
     </div>
 
-    <div class="stats">
-        <div class="stat-item">
-            <h3>5,000+</h3>
-            <p>አባላት</p>
-        </div>
-        <div class="stat-item">
-            <h3>1,200+</h3>
-            <p>መልእክቶች (Posts)</p>
-        </div>
-        <div class="stat-item">
-            <h3>450+</h3>
-            <p>የተመለሱ ጸሎቶች</p>
-        </div>
-    </div>
-
-    <section id="about">
-        <h2>ስለ እኛ (About Us)</h2>
-        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-            <p>የመዳን ቃል በጌታ በኢየሱስ ክርስቶስ ፍቅር የተመሰረተ አገልግሎት ሲሆን፣ የሰዎችን ሕይወት በወንጌል ለመለወጥ ይተጋል።</p>
-            <blockquote style="font-size: 1.2rem; color: var(--accent-color); font-weight: bold;">
-                "ወንጌልን ብሰብክ እንኳ የምመካበት የለኝም፤ ግድ ደርሶብኝ ነውና፤ ወንጌልንም ባልሰብክ ወዮልኝ።" <br> (1ኛ ቆሮንቶስ 9:16)
-            </blockquote>
-        </div>
-    </section>
-
-    <section id="prayer" style="background-color: #eee;">
-        <h2>የጸሎት ጥያቄ ይላኩ</h2>
-        <div class="prayer-form">
-            <form>
-                <input type="text" placeholder="ሙሉ ስም" required>
-                <input type="email" placeholder="ኢሜይል" required>
-                <select>
-                    <option>የጸሎት ጥያቄ አይነት ይምረጡ</option>
-                    <option>ለጤና</option>
-                    <option>ለበረከት</option>
-                    <option>ለቤተሰብ</option>
-                    <option>ሌላ</option>
-                </select>
-                <textarea rows="5" placeholder="የጸሎት ሃሳብዎን እዚህ ይጻፉ..."></textarea>
-                <button type="submit" class="btn">የጸሎት ጥያቄ ይላኩ</button>
-            </form>
-        </div>
-    </section>
-
-    <section id="study">
-        <h2>የመጽሐፍ ቅዱስ ጥናት (ማቴዎስ)</h2>
-        <div class="bible-study-list">
-            <div class="bible-item">
-                <span>ምዕራፍ 1: የኢየሱስ ክርስቶስ የትውልድ ሐረግ</span>
-                <button class="btn" style="width: auto; padding: 5px 15px;" onclick="this.innerText='ተጠናቋል ✓'; this.style.background='#4CAF50'">አንብቤያለሁ</button>
-            </div>
-            <div class="bible-item">
-                <span>ምዕራፍ 2: የሰብአ ሰገል መምጣት</span>
-                <button class="btn" style="width: auto; padding: 5px 15px;" onclick="this.innerText='ተጠናቋል ✓'; this.style.background='#4CAF50'">አንብቤያለሁ</button>
-            </div>
-        </div>
-    </section>
-
-    <section id="resources">
-        <h2>መንፈሳዊ ግብአቶች</h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center;">
-            <div style="background: white; padding: 20px; border-radius: 10px;">
-                <h4>PDF Files</h4>
-                <p>ጠቃሚ መጻሕፍት</p>
-            </div>
-            <div style="background: white; padding: 20px; border-radius: 10px;">
-                <h4>Audio & Video</h4>
-                <p>ስብከቶችና መዝሙሮች</p>
-            </div>
-            <div style="background: white; padding: 20px; border-radius: 10px;">
-                <h4>Pictures</h4>
-                <p>ጥቅሶችና ምስሎች</p>
-            </div>
-        </div>
-    </section>
-
-    <footer id="contact">
-        <div class="contact-grid">
-            <div>
-                <h3>Contact Us</h3>
-                <p><strong>Ministry Leader:</strong> Bruktawit Tsegaye Beyene</p>
-                <p><strong>Spiritual Guide</strong></p>
-                <p>📞 +251927503338</p>
-                <p>📧 berutawit072@gmail.com</p>
-                <p>✈️ Telegram: @berut_awit</p>
-            </div>
-            <div>
-                <h3>Quick Actions</h3>
-                <a href="tel:+251927503338" class="btn" style="margin-bottom: 10px;">Call Now</a>
-                <a href="mailto:berutawit072@gmail.com" class="btn">Send Email</a>
-            </div>
-            <div>
-                <h3>Join Our Community</h3>
-                <p>በየቀኑ መንፈሳዊ ሃሳቦችን ለማግኘት ቤተሰብ ይሁኑ።</p>
-                <a href="https://t.me/yemedan_kal" style="color: var(--accent-color);">t.me/yemedan_kal</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            &copy; 2026 የመዳን ቃል | Shine Jesus Christ
-        </div>
+    <footer>
+        &copy; 2026 የመዳን ቃል | በወልቂጤ ኢትዮጵያ የበለፀገ
     </footer>
 
 </body>
-                  </html>
-  
+</html>
